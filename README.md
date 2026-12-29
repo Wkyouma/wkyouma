@@ -3,10 +3,7 @@
 
 ### Olá, eu sou o Igor Terplak Gutierrez! 👋
 
-
-
-
-
+### 私はイゴールです
 
 <div style="display:flex; margin-top:10%; gap: 5px;"> 
  
