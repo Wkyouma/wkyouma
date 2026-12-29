@@ -5,7 +5,8 @@
 
 ### 私はイゴールです
 
-https://skillicons.dev/icons?i=js,python,html,css,git,github,vscode
+<img src="https://skillicons.dev/icons?i=js,python,html,css,git,github,vscode" alt="Tecnologias" />
+
 
 <div style="display:flex; margin-top:10%; gap: 5px;"> 
  
